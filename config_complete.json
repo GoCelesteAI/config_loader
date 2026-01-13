@@ -1,0 +1,11 @@
+{
+  "app_name": "Config Demo",
+  "version": "2.0.0",
+  "debug_mode": false,
+  "max_connections": 200,
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "myapp"
+  }
+}

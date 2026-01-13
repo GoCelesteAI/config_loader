@@ -1,0 +1,6 @@
+{
+  "app_name": "My Rust App",
+  "version": "1.0.0",
+  "debug_mode": true,
+  "max_connections": 100
+}
